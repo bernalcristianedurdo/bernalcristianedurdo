@@ -1,10 +1,10 @@
-<h1 align="center">Hi, I'm [Tu Nombre] 👋 | IT Assistant & Aspiring Cybersecurity Engineer</h1>
+<h1 align="center">Hi, I'm Cristian Eduardo Bernal Quiceno 👋 | IT Assistant & Aspiring Cybersecurity Engineer</h1>
 <p align="center">
   <em>Building secure, reliable infrastructure and automating processes in real-world environments.</em>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/[TU-USUARIO-LINKEDIN]/">
+  <a href="www.linkedin.com/in/cristian-bernal-a5086a1a2">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:[TU-CORREO]">
@@ -58,4 +58,4 @@
 ---
 
 ### 📫 Let's Connect!
-I'm always open to networking with cybersecurity professionals, mentors, and recruiters looking for a proactive junior talent. Reach out via [LinkedIn](https://www.linkedin.com/in/[TU-USUARIO-LINKEDIN]/).
+I'm always open to networking with cybersecurity professionals, mentors, and recruiters looking for a proactive junior talent. Reach out via [LinkedIn](www.linkedin.com/in/cristian-bernal-a5086a1a2).
